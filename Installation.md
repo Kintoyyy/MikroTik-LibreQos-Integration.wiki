@@ -24,7 +24,8 @@ Before proceeding, ensure the following:
 
 2. **Install the `routeros_api` library**:
    ```bash
-   pip3 install routeros_api
+   sudo apt install pipx
+   pipx install routeros_api
    ```
 
 ---
@@ -203,4 +204,3 @@ sudo systemctl enable updatecsv.service
 ---
 
 This guide ensures smooth installation and operation of the **LibreQoS MikroTik PPP and Active Hotspot User Sync** script. If you encounter issues, refer to the troubleshooting section or check the logs for detailed error messages.
-
