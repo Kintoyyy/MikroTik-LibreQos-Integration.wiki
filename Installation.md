@@ -30,16 +30,23 @@ Before proceeding, ensure the following:
 
 ---
 
-### **Step 2: Download and Run the Installation Script**
-1. **Download the installation script**:
-   - Save the script provided in the previous response to a file, e.g., `install_updatecsv.sh`.
+### **Step 2: Clone and Run the Installation Script**
+1. **Clone this repository**:
+   ```bash
+   git clone https://github.com/Kintoyyy/MikroTik-LibreQos-Integration
+   ```
 
-2. **Make the script executable**:
+2. **Navigate to the directory**:
+   ```bash
+   cd MikroTik-LibreQos-Integration
+   ```
+
+3. **Make the script executable**:
    ```bash
    chmod +x install_updatecsv.sh
    ```
 
-3. **Run the script**:
+4. **Run the script**:
    ```bash
    sudo ./install_updatecsv.sh
    ```
@@ -129,6 +136,10 @@ If you need to customize the script (e.g., change the MikroTik router IP or cred
    ```bash
    sudo systemctl restart updatecsv.service
    ```
+3. **Check the logs if running successfully**:
+   ```bash
+   journalctl -u updatecsv.service --no-pager --since "1 hour ago"
+   ```
 
 ---
 
@@ -204,3 +215,4 @@ sudo systemctl enable updatecsv.service
 ---
 
 This guide ensures smooth installation and operation of the **LibreQoS MikroTik PPP and Active Hotspot User Sync** script. If you encounter issues, refer to the troubleshooting section or check the logs for detailed error messages.
+
